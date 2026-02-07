@@ -31,7 +31,7 @@ bs_price = S0 * norm.cdf(d1) - K * np.exp(-r*T) * norm.cdf(d2)
 print(f"Black-Scholes Theoretical Price: {bs_price:.4f}")
 
 # Simulation Sizes: 1k, 10k, ..., 1M
-sim_sizes = np.logspace(3, 6, num=50, dtype=int)
+sim_sizes = np.logspace(3, 6, num=1000, dtype=int)
 prices = []
 times = []
 
